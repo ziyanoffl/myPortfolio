@@ -102,10 +102,10 @@ export function Cover({sections}) {
         <span>{profile.role}</span>
       </div>
       <div className="cover-grid">
+        <Reveal as="h1" variant="lines" className="cover-name" delay={150}>
+          <Lines text={profile.name} />
+        </Reveal>
         <div className="cover-main">
-          <Reveal as="h1" variant="lines" className="cover-name" delay={150}>
-            <Lines text={profile.name} />
-          </Reveal>
           <Reveal as="p" className="standfirst" delay={450}>
             {profile.standfirst}
           </Reveal>
