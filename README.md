@@ -1,6 +1,6 @@
 # Ziyan Rilwan - Data Analyst Portfolio 📊
 
-Welcome to my personal portfolio website! This site showcases my work as a Data Analyst, highlighting my skills in Tableau, Power BI, SQL, Python, and more.
+Welcome to my personal portfolio website! This site showcases my work as a Data Analyst, highlighting my skills in Power BI, SQL, Python, and more.
 
 ## 👋 About Me
 
@@ -8,7 +8,7 @@ I am an analytical and detail-oriented Data Analyst with 3+ years of professiona
 
 ## 🛠 Tech Stack
 
-*   **Business Intelligence:** Tableau, Power BI
+*   **Business Intelligence:** Power BI
 *   **Data Analysis:** SQL (Joins, CTEs, Window Functions), Excel
 *   **Programming:** Python (Pandas, NumPy, Matplotlib), JavaScript
 *   **Tools:** Git, Docker, SharePoint, PowerApps

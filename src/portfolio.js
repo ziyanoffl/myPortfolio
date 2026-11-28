@@ -37,7 +37,7 @@ const highlights = [
 ];
 
 const letter = [
-  "I work where operations meet data. At Emerson I build and maintain the Tableau and Power BI dashboards that track operational KPIs, along with the PowerApps, SharePoint and Python pipelines that feed them.",
+  "I work where operations meet data. At Emerson I build and maintain the Power BI dashboards that track operational KPIs, along with the PowerApps, SharePoint and Python pipelines that feed them.",
   "Before that I spent eighteen months at TecHome Technologies designing Power BI reporting for sales, marketing and operations, writing the SQL behind it and reconciling the figures that reached the executive team.",
   "My training is in software engineering, with a first-class BSc from Solent University and a postgraduate diploma in data science from Manipal. It shows in how I work: tested queries, documented metric definitions, and reports that answer a clear question."
 ];
@@ -60,7 +60,7 @@ const experience = [
     start: "2025-07",
     end: "2026-03",
     summary:
-      "Built and maintained interactive Tableau and Power BI dashboards for operational KPIs.",
+      "Built and maintained interactive Power BI dashboards for operational KPIs.",
     points: [
       "Automated data ingestion and transformation pipelines using PowerApps, SharePoint and Python scripts, reducing manual work by 30%.",
       "Partnered with data engineers to design secure, scalable data sources and optimise SQL queries for performance.",
@@ -108,7 +108,7 @@ const capabilities = {
   // Self-assessed, shown as Fig. 2
   proficiency: [
     {name: "SQL and data analysis", value: 90},
-    {name: "Business intelligence: Tableau, Power BI", value: 85},
+    {name: "Business intelligence: Power BI", value: 85},
     {name: "Python and statistics", value: 75}
   ],
   instruments: [
@@ -120,7 +120,7 @@ const capabilities = {
         "Excel"
       ]
     },
-    {group: "Reporting", items: ["Power BI", "Tableau"]},
+    {group: "Reporting", items: ["Power BI"]},
     {
       group: "Automation",
       items: ["PowerApps", "SharePoint", "Python scripting"]
