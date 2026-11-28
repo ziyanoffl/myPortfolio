@@ -323,12 +323,15 @@ export function Projects({n}) {
   if (!projects.length) return null;
   return (
     <section id="projects" className="page section">
-      <Head n={n} title="Projects" />
+      <Head n={n} title="Projects">
+        Machine learning and AI work, with source code.
+      </Head>
       <ol className="ledger">
         {projects.map((p, i) => (
           <Reveal as="li" className="ledger-row" key={p.name} delay={i * 90}>
             <div className="lg-when label">
               <span>{p.year}</span>
+              {p.context && <span className="dur">{p.context}</span>}
             </div>
             <div className="lg-what">
               <h3>

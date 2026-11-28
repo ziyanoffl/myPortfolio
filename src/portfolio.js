@@ -132,9 +132,37 @@ const capabilities = {
   ]
 };
 
-// Add projects and a "Projects" chapter appears automatically.
-// { name, year, summary, tags: ["Power BI"], url: "https://..." }
-const projects = [];
+// AI and machine learning projects; the "Projects" chapter appears when this is non-empty.
+// { name, year, summary, context, tags: [], url }
+// Source: LinkedIn projects and the matching GitHub repositories.
+const projects = [
+  {
+    name: "AI-powered ERP system",
+    year: "Nov 2023 – Jan 2024",
+    context: "Solent University",
+    summary:
+      "An ERP web app with built-in analysis: it uses the OpenAI API to answer questions about the business data it holds.",
+    tags: ["Python", "Django", "OpenAI API"],
+    url: "https://github.com/ziyanoffl/ERPsystem"
+  },
+  {
+    name: "Heart disease prediction model",
+    year: "Aug 2023",
+    summary:
+      "Predicts heart disease from health indicators with 77% accuracy, including the preprocessing, exploratory analysis and visualisations behind it.",
+    tags: ["Python", "Machine learning", "Jupyter"],
+    url: "https://github.com/ziyanoffl/Heart_Disease_Prediction"
+  },
+  {
+    name: "Stock price prediction app",
+    year: "Aug 2023",
+    context: "Solent University",
+    summary:
+      "A Django app built around a fine-tuned machine learning model that predicts stock prices, with an interactive interface and thorough error handling.",
+    tags: ["Python", "Django", "Machine learning"],
+    url: "https://github.com/ziyanoffl/stock_project"
+  }
+];
 
 const correspondence = {
   lead: "For roles, projects or a conversation about data, write to me."
