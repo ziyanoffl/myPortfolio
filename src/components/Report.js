@@ -324,7 +324,7 @@ export function Projects({n}) {
   return (
     <section id="projects" className="page section">
       <Head n={n} title="Projects">
-        Machine learning and AI work, most recent first.
+        Machine learning and AI work, most recent first, with source code.
       </Head>
       <ol className="ledger">
         {projects.map((p, i) => (

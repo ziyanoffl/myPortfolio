@@ -142,7 +142,8 @@ const projects = [
     context: "PG Diploma final project, MAHE",
     summary:
       "A machine learning framework for Hadoop's small-files problem. It predicts how files will be accessed, batches related small files together and places each batch on a suitable storage tier (NVMe, SSD or HDD). In simulation on 10,000 IoT-style files, it cut HDFS namespace entries by 99.94%.",
-    tags: ["Python", "scikit-learn", "XGBoost", "HDFS"]
+    tags: ["Python", "scikit-learn", "XGBoost", "HDFS"],
+    url: "https://github.com/ziyanoffl/HDFS-TierMerge"
   },
   {
     name: "AI-powered ERP system",
