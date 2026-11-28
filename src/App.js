@@ -1,68 +1,65 @@
-import React, {useEffect, useMemo} from "react";
+import React, {useEffect} from "react";
 import "./App.css";
-import Backdrop from "./components/Backdrop";
-import Nav from "./components/Nav";
-import Hero from "./components/Hero";
+import Masthead from "./components/Masthead";
 import {
-  About,
-  Contact,
-  Education,
-  Experience,
-  Footer,
-  Marquee,
+  Capabilities,
+  Colophon,
+  Correspondence,
+  Cover,
+  Highlights,
+  Letter,
+  Operations,
   Projects,
-  Skills
-} from "./components/Sections";
-import {greeting, projects} from "./portfolio";
+  Qualifications
+} from "./components/Report";
+import {profile, projects} from "./portfolio";
 import {useLocalStorage} from "./hooks/useLocalStorage";
+import {roman} from "./lib/dates";
 
-function systemPrefersDark() {
-  return typeof window.matchMedia === "function"
-    ? window.matchMedia("(prefers-color-scheme: dark)").matches
-    : true;
-}
+const SECTIONS = [
+  {id: "highlights", label: "Highlights", C: Highlights},
+  {id: "letter", label: "A note from the analyst", C: Letter},
+  {id: "operations", label: "Operating review", C: Operations},
+  {id: "capabilities", label: "Capabilities", C: Capabilities},
+  {id: "qualifications", label: "Qualifications", C: Qualifications},
+  projects.length > 0 && {id: "projects", label: "Projects", C: Projects},
+  {id: "correspondence", label: "Correspondence", C: Correspondence}
+]
+  .filter(Boolean)
+  .map((s, i) => ({...s, n: roman(i + 1)}));
+
+const systemPrefersDark = () =>
+  typeof window.matchMedia === "function" &&
+  window.matchMedia("(prefers-color-scheme: dark)").matches;
 
 export default function App() {
-  const [isDark, setIsDark] = useLocalStorage("isDark", systemPrefersDark());
+  const [isDark, setIsDark] = useLocalStorage(
+    "nightEdition",
+    systemPrefersDark()
+  );
 
   useEffect(() => {
     document.documentElement.dataset.theme = isDark ? "dark" : "light";
   }, [isDark]);
 
-  const links = useMemo(
-    () =>
-      [
-        {id: "home", label: "Home"},
-        {id: "about", label: "About"},
-        {id: "skills", label: "Skills"},
-        {id: "experience", label: "Experience"},
-        {id: "education", label: "Education"},
-        projects.items.length && {id: "projects", label: "Projects"},
-        {id: "contact", label: "Contact"}
-      ].filter(Boolean),
-    []
-  );
-
   return (
     <>
-      <Backdrop />
-      <Nav
-        links={links}
+      <a className="skip label" href="#highlights">
+        Skip to content
+      </a>
+      <Masthead
+        sections={SECTIONS}
+        name={profile.name}
         isDark={isDark}
         onToggleTheme={() => setIsDark(!isDark)}
-        brand={greeting.username}
       />
       <main>
-        <Hero />
-        <Marquee />
-        <About />
-        <Skills />
-        <Experience />
-        <Education />
-        <Projects />
-        <Contact />
+        <Cover sections={SECTIONS} />
+        {SECTIONS.map(({id, n, C}) => (
+          <C key={id} n={n} />
+        ))}
       </main>
-      <Footer />
+      <Colophon />
     </>
   );
 }

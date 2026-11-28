@@ -1,165 +1,152 @@
-/* All site content lives here. Edit this file to change what the portfolio shows. */
+/* All site content lives here. Edit this file to change what the portfolio shows.
+   Dates use "YYYY-MM". end: null means the role is current. */
 
-const greeting = {
-  username: "Ziyan Rilwan",
-  intro: "Hi, I'm",
-  roles: [
-    "Data Analyst",
-    "BI Dashboard Builder",
-    "SQL & Python Automator",
-    "Software Engineer"
-  ],
-  subTitle:
-    "I turn messy data into clear stories: interactive dashboards, automated pipelines and decisions teams can trust.",
-  resumeLink: "./Ziyan-Rilwan.pdf", // Set to empty to hide the button
-  isHireable: true // Shows the "Open to opportunities" badge
+const profile = {
+  name: "Ziyan Rilwan",
+  role: "Data Analyst",
+  standfirst:
+    "Data analyst and software engineer. I build the dashboards, pipelines and SQL that operations teams use to make decisions, and I document the numbers so they can be trusted.",
+  resumeLink: "./Ziyan-Rilwan.pdf", // Set to "" to hide the link
+  email: "ziyanrilwan@gmail.com",
+  phone: "+971 50 648 0018",
+  links: [
+    {label: "LinkedIn", url: "https://linkedin.com/in/ziyan-rilwan"},
+    {label: "GitHub", url: "https://github.com/ziyanoffl"}
+  ]
 };
 
-const socialMediaLinks = {
-  github: "https://github.com/ziyanoffl",
-  linkedin: "https://linkedin.com/in/ziyan-rilwan",
-  gmail: "ziyanrilwan@gmail.com"
-};
-
-// Animated counters under "What I Do" and in the hero dashboard
-const stats = [
-  {value: 3, suffix: "+", label: "Years in data"},
-  {value: 30, suffix: "%", label: "Manual work automated"},
-  {value: 3, suffix: "", label: "Roles shipped"},
-  {value: 1, suffix: "st", label: "Class Honours"}
+// "years" is calculated from the earliest role start date.
+const highlights = [
+  {
+    kind: "years",
+    label: "years in data roles",
+    note: "Counted from September 2023, across TecHome Technologies and Emerson."
+  },
+  {
+    value: 30,
+    suffix: "%",
+    label: "less manual work in data ingestion",
+    note: "From automating ingestion and transformation with PowerApps, SharePoint and Python at Emerson."
+  },
+  {
+    value: 1,
+    suffix: "st",
+    label: "Class Honours, BSc Software Engineering",
+    note: "Solent University, 2024. Equivalent to a 3.7 to 4.0 GPA."
+  }
 ];
 
-const skillsSection = {
-  title: "What I Do",
-  subTitle: "Building data solutions that drive business decisions",
-  skills: [
-    {
-      icon: "fas fa-chart-line",
-      title: "Dashboards & BI",
-      text: "Interactive Tableau and Power BI dashboards that turn operational KPIs into actionable insight."
-    },
-    {
-      icon: "fas fa-gears",
-      title: "Automation",
-      text: "Workflows and data pipelines with Python, PowerApps and SharePoint that remove manual effort."
-    },
-    {
-      icon: "fas fa-database",
-      title: "SQL Analysis",
-      text: "Complex queries with JOINs, CTEs and window functions for validation and reporting."
-    },
-    {
-      icon: "fas fa-broom",
-      title: "Data Wrangling",
-      text: "Raw data cleaned and reshaped into structured formats ready for business intelligence."
-    }
+const letter = [
+  "I work where operations meet data. At Emerson I build and maintain the Tableau and Power BI dashboards that track operational KPIs, along with the PowerApps, SharePoint and Python pipelines that feed them.",
+  "Before that I spent eighteen months at TecHome Technologies designing Power BI reporting for sales, marketing and operations, writing the SQL behind it and reconciling the figures that reached the executive team.",
+  "My training is in software engineering, with a first-class BSc from Solent University and a postgraduate diploma in data science from Manipal. It shows in how I work: tested queries, documented metric definitions, and reports that answer a clear question."
+];
+
+const experience = [
+  {
+    role: "IT Analyst",
+    company: "Emerson",
+    short: "Emerson",
+    start: "2026-03",
+    end: null,
+    summary:
+      "Full-time IT Analyst, continuing the BI dashboard and data automation work started during the internship.",
+    points: []
+  },
+  {
+    role: "IT Analyst Intern",
+    company: "Emerson",
+    short: "Emerson",
+    start: "2025-07",
+    end: "2026-03",
+    summary:
+      "Built and maintained interactive Tableau and Power BI dashboards for operational KPIs.",
+    points: [
+      "Automated data ingestion and transformation pipelines using PowerApps, SharePoint and Python scripts, reducing manual work by 30%.",
+      "Partnered with data engineers to design secure, scalable data sources and optimise SQL queries for performance.",
+      "Documented data flows and metric definitions so KPIs were tracked consistently across departments."
+    ]
+  },
+  {
+    role: "Data Analyst",
+    company: "TecHome Technologies Pvt Ltd. (CONTEXT)",
+    short: "TecHome",
+    start: "2023-09",
+    end: "2025-03",
+    summary:
+      "Designed and deployed Power BI dashboards tracking sales, marketing and operational metrics.",
+    points: [
+      "Developed and maintained complex SQL (joins, CTEs, window functions) for data validation and reporting.",
+      "Ran data quality checks and reconciliation to keep executive dashboards accurate.",
+      "Worked with leadership to define measurable KPIs and automate recurring reporting."
+    ]
+  }
+];
+
+// Use start/end for known months, or year for a completion year only.
+const education = [
+  {
+    title: "Postgraduate Diploma in Data Science",
+    school: "Manipal Academy of Higher Education (MAHE)",
+    short: "MAHE",
+    logo: require("./assets/images/manipal.png"),
+    start: "2025-03",
+    end: "2026-01",
+    note: "Advanced machine learning, NLP, deep learning and applied data science projects."
+  },
+  {
+    title: "BSc (Hons) Software Engineering",
+    school: "Solent University",
+    short: "Solent",
+    logo: require("./assets/images/solent_uni.png"),
+    year: 2024,
+    note: "First Class Honours. Machine learning, data science, DevOps, an industrial consulting project and a dissertation."
+  }
+];
+
+const capabilities = {
+  // Self-assessed, shown as Fig. 2
+  proficiency: [
+    {name: "SQL and data analysis", value: 90},
+    {name: "Business intelligence: Tableau, Power BI", value: 85},
+    {name: "Python and statistics", value: 75}
   ],
-  tools: [
-    {name: "HTML5", icon: "fab fa-html5"},
-    {name: "CSS3", icon: "fab fa-css3-alt"},
-    {name: "JavaScript", icon: "fab fa-js"},
-    {name: "React", icon: "fab fa-react"},
-    {name: "Node.js", icon: "fab fa-node-js"},
-    {name: "SQL", icon: "fas fa-database"},
-    {name: "AWS", icon: "fab fa-aws"},
-    {name: "Python", icon: "fab fa-python"},
-    {name: "Docker", icon: "fab fa-docker"},
-    {name: "Tableau", icon: "fas fa-chart-bar"},
-    {name: "Power BI", icon: "fas fa-chart-pie"}
-  ]
-};
-
-const techStack = {
-  title: "Proficiency",
-  experience: [
-    {Stack: "Business Intelligence", detail: "Tableau, Power BI", percent: 85},
-    {Stack: "SQL & Data Analysis", detail: "Joins, CTEs, windows", percent: 90},
-    {Stack: "Python & Statistics", detail: "Pandas, NumPy", percent: 75}
-  ]
-};
-
-const educationInfo = {
-  title: "Education",
-  schools: [
+  instruments: [
     {
-      schoolName: "Manipal Academy of Higher Education (MAHE)",
-      logo: require("./assets/images/manipal.png"),
-      subHeader: "Postgraduate Diploma in Data Science",
-      duration: "Mar 2025 – Jan 2026",
-      desc: "Modules: Advanced Machine Learning, NLP, Deep Learning, Data Science Projects."
+      group: "Analysis",
+      items: [
+        "SQL: joins, CTEs, window functions",
+        "Python: Pandas, NumPy, Matplotlib",
+        "Excel"
+      ]
+    },
+    {group: "Reporting", items: ["Power BI", "Tableau"]},
+    {
+      group: "Automation",
+      items: ["PowerApps", "SharePoint", "Python scripting"]
     },
     {
-      schoolName: "Solent University",
-      logo: require("./assets/images/solent_uni.png"),
-      subHeader: "BSc (Hons) Software Engineering",
-      duration: "2024",
-      desc: "First Class Honours (equivalent to 3.7 – 4.0 GPA). Modules: Machine Learning, Data Science, DevOps, Industrial Consulting Project, Dissertation Project."
+      group: "Engineering",
+      items: ["JavaScript, React, Node.js", "HTML and CSS", "Docker, AWS, Git"]
     }
   ]
 };
 
-const workExperiences = {
-  title: "Experience",
-  experience: [
-    {
-      role: "IT Analyst",
-      company: "Emerson",
-      companylogo: require("./assets/images/Emerson.png"),
-      date: "Mar 2026 – Present",
-      desc: "Full-time IT Analyst at Emerson, continuing the BI dashboard and data automation work started during my internship.",
-      descBullets: []
-    },
-    {
-      role: "IT Analyst Intern",
-      company: "Emerson",
-      companylogo: require("./assets/images/Emerson.png"),
-      date: "Jul 2025 – Mar 2026",
-      desc: "Built and maintained interactive Tableau and Power BI dashboards for operational KPIs.",
-      descBullets: [
-        "Automated data ingestion and transformation pipelines using PowerApps, SharePoint, and Python scripts to reduce manual work by 30%.",
-        "Partnered with Data Engineers to design secure and scalable data sources and optimize SQL queries for performance.",
-        "Documented data flows and metrics definitions, ensuring consistent KPI tracking across departments."
-      ]
-    },
-    {
-      role: "Data Analyst",
-      company: "TecHome Technologies Pvt Ltd. (CONTEXT)",
-      companylogo: require("./assets/images/techome.png"),
-      date: "Sep 2023 – Mar 2025",
-      desc: "Designed and deployed BI dashboards in Power BI to track sales, marketing, and operational metrics.",
-      descBullets: [
-        "Developed and maintained complex SQL queries (joins, CTEs, window functions) for data validation and reporting.",
-        "Conducted data quality checks and reconciliation to ensure accuracy in executive dashboards.",
-        "Collaborated with leadership to define measurable business KPIs and automate recurring reporting workflows."
-      ]
-    }
-  ]
-};
+// Add projects and a "Projects" chapter appears automatically.
+// { name, year, summary, tags: ["Power BI"], url: "https://..." }
+const projects = [];
 
-// Add projects here and the Projects section appears automatically.
-// { name, desc, tags: ["Power BI"], links: [{name: "GitHub", url: "..."}] }
-const projects = {
-  title: "Projects",
-  subTitle: "Selected work",
-  items: []
-};
-
-const contactInfo = {
-  title: "Let's build something",
-  subtitle:
-    "Have a project in mind or want to talk data analytics? I'd love to hear from you.",
-  number: "+971 50 648 0018",
-  email_address: "ziyanrilwan@gmail.com"
+const correspondence = {
+  lead: "For roles, projects or a conversation about data, write to me."
 };
 
 export {
-  greeting,
-  socialMediaLinks,
-  stats,
-  skillsSection,
-  techStack,
-  educationInfo,
-  workExperiences,
+  profile,
+  highlights,
+  letter,
+  experience,
+  education,
+  capabilities,
   projects,
-  contactInfo
+  correspondence
 };

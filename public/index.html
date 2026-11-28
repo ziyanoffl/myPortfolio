@@ -7,20 +7,27 @@
     <link rel="icon" sizes="32x32" type="image/png" href="%PUBLIC_URL%/favicon-32x32.png" />
     <link rel="icon" sizes="16x16" type="image/png" href="%PUBLIC_URL%/favicon-16x16.png" />
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <link rel="mask-icon" href="%PUBLIC_URL%/safari-pinned-tab.svg" color="#7c5cff" />
-    <meta name="msapplication-TileColor" content="#07070f" />
-    <meta name="theme-color" content="#07070f" />
-    <meta name="color-scheme" content="dark light" />
-    <meta name="description" content="Ziyan Rilwan's portfolio: projects, skills, and experience as a Data Analyst and Software Engineer." />
-    <title>Ziyan Rilwan | Data Analyst</title>
+    <link rel="mask-icon" href="%PUBLIC_URL%/safari-pinned-tab.svg" color="#c8361b" />
+    <meta name="msapplication-TileColor" content="#f2ede3" />
+    <meta name="theme-color" content="#f2ede3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#15130f" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Ziyan Rilwan, data analyst: career report covering roles at Emerson and TecHome, BI and SQL capabilities, and qualifications." />
+    <title>Ziyan Rilwan · Career Report</title>
+    <script>
+      try {
+        var v = localStorage.getItem("nightEdition");
+        var dark = v !== null ? JSON.parse(v) : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch (e) {}
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&amp;display=swap" rel="stylesheet" />
   </head>
   <body>
-    <noscript>You need to enable JavaScript to view this portfolio.</noscript>
+    <noscript>This career report needs JavaScript to display.</noscript>
     <div id="root"></div>
   </body>
 </html>
